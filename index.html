@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tauma, intégration santé et projets perso</title>
-  <meta name="description" content="Je fais circuler les données de santé d’un logiciel à l’autre (HL7, Mirth Connect, Debian). Le soir, je construis des jeux, des applis auto-hébergées et des outils.">
+  <meta name="description" content="Je fais circuler les données de santé d’un logiciel à l’autre (HL7, Mirth Connect, Debian). Le soir, je construis des applis auto-hébergées et des outils.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Tauma, intégration santé et projets perso">
-  <meta property="og:description" content="Flux HL7, Mirth Connect, serveurs Debian. Et le soir : jeux, applis auto-hébergées, outils.">
+  <meta property="og:description" content="Flux HL7, Mirth Connect, serveurs Debian. Et le soir : applis auto-hébergées et outils.">
   <meta property="og:url" content="https://tomj02.github.io/">
   <meta name="theme-color" content="#F2F4F1" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#14212A" media="(prefers-color-scheme: dark)">
@@ -39,8 +39,8 @@
             <code class="seg"><span class="seg-id">MSH</span><span class="d">|</span><wbr><span class="f" data-ref="MSH-2" data-name="Caractères d’encodage" data-note="Les séparateurs de tout le message&#160;: ^ pour les composants, ~ pour les répétitions, \ pour l’échappement, &amp; pour les sous-composants."><span class="d">^</span><span class="d">~</span><span class="d">\</span><span class="d">&amp;</span></span><span class="d">|</span><wbr>PORTFOLIO<span class="d">|</span><wbr><span class="f" data-ref="MSH-4" data-name="Établissement émetteur" data-note="TOMJ02, mon pseudo sur GitHub.">TOMJ02</span><span class="d">|</span><wbr><span class="f" data-ref="MSH-5" data-name="Application réceptrice" data-note="Vous.">VISITEUR</span><span class="d">|</span><wbr>WEB<span class="d">|</span><wbr><span class="f" data-ref="MSH-7" data-name="Date et heure du message" data-note="L’heure de votre arrivée, calculée à l’ouverture de la page." data-now>202612041332</span><span class="d">|</span><wbr><span class="d">|</span><wbr><span class="f" data-ref="MSH-9" data-name="Type de message" data-note="Enregistrement d’un patient externe. Ici, votre arrivée sur la page.">ADT<span class="d">^</span>A04</span><span class="d">|</span><wbr>TJ0001<span class="d">|</span><wbr><span class="f" data-ref="MSH-11" data-name="Mode de traitement" data-note="P comme production. Ce n’est pas un test.">P</span><span class="d">|</span><wbr>2.5</code>
             <code class="seg"><span class="seg-id">PID</span><span class="d">|</span><wbr>1<span class="d">|</span><wbr><span class="d">|</span><wbr><span class="f" data-ref="PID-3" data-name="Identifiant" data-note="TOMJ02, attribué par GitHub&#160;: c’est le 4e composant, l’autorité qui délivre l’identifiant.">TOMJ02<span class="d">^</span><span class="d">^</span><span class="d">^</span>GITHUB</span><span class="d">|</span><wbr><span class="d">|</span><wbr><span class="f" data-ref="PID-5" data-name="Nom" data-note="Tauma. C’est moi.">TAUMA</span><span class="d">|</span><wbr><span class="d">|</span><wbr><span class="d">|</span><wbr><span class="d">|</span><wbr><span class="d">|</span><wbr><span class="d">|</span><wbr><span class="f" data-ref="PID-11" data-name="Adresse" data-note="Seul le 6e composant est rempli, celui du pays&#160;: la France."><span class="d">^</span><span class="d">^</span><span class="d">^</span><span class="d">^</span><span class="d">^</span>FR</span></code>
             <code class="seg"><span class="seg-id">OBX</span><span class="d">|</span><wbr>1<span class="d">|</span><wbr>TX<span class="d">|</span><wbr><span class="f" data-ref="OBX-3" data-name="Ce qui est observé" data-note="Mon métier.">METIER<span class="d">^</span>Métier</span><span class="d">|</span><wbr><span class="d">|</span><wbr><span class="f" data-ref="OBX-5" data-name="Valeur observée" data-note="Quatre répétitions séparées par des ~&#160;: ce que je fais au travail. Le détail est plus bas.">Intégration santé<span class="d">~</span>HL7 v2<span class="d">~</span>Mirth Connect<span class="d">~</span>Debian</span><span class="d">|</span><wbr><span class="d">|</span><wbr><span class="d">|</span><wbr><span class="d">|</span><wbr><span class="d">|</span><wbr><span class="d">|</span><wbr>F</code>
-            <code class="seg"><span class="seg-id">OBX</span><span class="d">|</span><wbr>2<span class="d">|</span><wbr>TX<span class="d">|</span><wbr><span class="f" data-ref="OBX-3" data-name="Ce qui est observé" data-note="Ce que je fais le soir.">SOIR<span class="d">^</span>Le soir</span><span class="d">|</span><wbr><span class="d">|</span><wbr><span class="f" data-ref="OBX-5" data-name="Valeur observée" data-note="Trois répétitions&#160;: jeux, applis auto-hébergées, outils.">Jeux<span class="d">~</span>Applis auto-hébergées<span class="d">~</span>Outils</span><span class="d">|</span><wbr><span class="d">|</span><wbr><span class="d">|</span><wbr><span class="d">|</span><wbr><span class="d">|</span><wbr><span class="d">|</span><wbr>F</code>
-            <code class="seg"><span class="f f-seg" data-ref="ZPJ" data-name="Segment Z" data-note="Les segments qui commencent par Z sont libres&#160;: chaque site y range ses données maison. ZPJ, ce sont mes projets perso."><span class="seg-id">ZPJ</span></span><span class="d">|</span><wbr>1<span class="d">|</span><wbr><span class="f" data-ref="ZPJ-2" data-name="Nombre de projets" data-note="Neuf, présentés dans la section Projets.">9</span><span class="d">|</span><wbr><span class="f" data-ref="ZPJ-3" data-name="Catégories" data-note="Jeux, applis, outils.">JEUX<span class="d">^</span>APPLIS<span class="d">^</span>OUTILS</span></code>
+            <code class="seg"><span class="seg-id">OBX</span><span class="d">|</span><wbr>2<span class="d">|</span><wbr>TX<span class="d">|</span><wbr><span class="f" data-ref="OBX-3" data-name="Ce qui est observé" data-note="Ce que je fais le soir.">SOIR<span class="d">^</span>Le soir</span><span class="d">|</span><wbr><span class="d">|</span><wbr><span class="f" data-ref="OBX-5" data-name="Valeur observée" data-note="Deux répétitions&#160;: applis auto-hébergées, outils.">Applis auto-hébergées<span class="d">~</span>Outils</span><span class="d">|</span><wbr><span class="d">|</span><wbr><span class="d">|</span><wbr><span class="d">|</span><wbr><span class="d">|</span><wbr><span class="d">|</span><wbr>F</code>
+            <code class="seg"><span class="f f-seg" data-ref="ZPJ" data-name="Segment Z" data-note="Les segments qui commencent par Z sont libres&#160;: chaque site y range ses données maison. ZPJ, ce sont mes projets perso."><span class="seg-id">ZPJ</span></span><span class="d">|</span><wbr>1<span class="d">|</span><wbr><span class="f" data-ref="ZPJ-2" data-name="Nombre de projets" data-note="Deux, présentés dans la section Projets.">2</span><span class="d">|</span><wbr><span class="f" data-ref="ZPJ-3" data-name="Catégories" data-note="Applis, outils.">APPLIS<span class="d">^</span>OUTILS</span></code>
           </div>
           <figcaption class="msg-hint">Un message HL7, le format que les logiciels de santé s’échangent. Survolez ou touchez un champ pour le décoder&nbsp;; au clavier, Tab puis les flèches.</figcaption>
         </div>
@@ -49,7 +49,7 @@
       <div class="wrap hero-grid">
         <div class="intro">
           <h1 id="titre">Je fais circuler les données de santé d’un logiciel à l’autre.</h1>
-          <p>Je travaille dans l’informatique de santé, sur l’intégration entre logiciels cliniques&nbsp;: flux HL7, Mirth Connect, serveurs Debian. Le soir, je construis des jeux, des applis auto-hébergées et des outils qui m’évitent les tâches répétitives.</p>
+          <p>Je travaille dans l’informatique de santé, sur l’intégration entre logiciels cliniques&nbsp;: flux HL7, Mirth Connect, serveurs Debian. Le soir, je construis des applis auto-hébergées et des outils qui m’évitent les tâches répétitives.</p>
         </div>
 
         <aside class="reader" aria-live="polite" aria-label="Lecture du champ sélectionné">
@@ -86,79 +86,11 @@
 
     <section id="projets" class="section wrap" aria-labelledby="titre-projets">
       <h2 id="titre-projets">Projets</h2>
-      <p class="lead">Faits sur mon temps libre. Certains tournent déjà à la maison, d’autres sont encore sur l’établi.</p>
-
-      <div class="group">
-        <h3>Jeux</h3>
-        <div class="group-list">
-          <article class="project">
-            <div class="project-head">
-              <h4>Dead Sector</h4>
-              <span class="status status--live">Jouable</span>
-            </div>
-            <p>Survie face à des vagues de zombies, en vue de dessus, inspiré du mode Zombies de Call of Duty. Jusqu’à quatre joueurs en ligne grâce à un serveur relais où l’hôte fait autorité sur la partie. Gestion des emplacements d’armes et des vagues, déployé sur un serveur Ubuntu.</p>
-            <p class="stack">JavaScript, HTML5 Canvas, Node.js, Socket.IO</p>
-          </article>
-
-          <article class="project">
-            <div class="project-head">
-              <h4>Astreinte&nbsp;: 3&nbsp;h du matin</h4>
-              <span class="status status--wip">En cours</span>
-            </div>
-            <p>Vous êtes de garde sur une station spatiale et les alertes tombent en pleine nuit. À vous de trier, de réparer et de tenir jusqu’au matin. Prévu pour le Google Play Store.</p>
-            <p class="stack">JavaScript, Capacitor</p>
-          </article>
-
-          <article class="project">
-            <div class="project-head">
-              <h4>Démolibot</h4>
-              <span class="status status--wip">En cours</span>
-            </div>
-            <p>Jeu incrémental en 3D voxel, à la première personne&nbsp;: un robot démolit des murs pour financer ses améliorations. Objectif&nbsp;: une sortie sur Steam.</p>
-            <p class="stack">JavaScript, Three.js</p>
-          </article>
-
-          <article class="project">
-            <div class="project-head">
-              <h4>RTS multijoueur</h4>
-              <span class="status status--wip">En cours</span>
-            </div>
-            <p>Un jeu de stratégie pour Steam&nbsp;: bâtir sa ville, faire tourner l’économie et le réseau électrique, lever une armée pour attaquer ou se défendre. Rendu inspiré de Command &amp; Conquer.</p>
-            <p class="stack">Godot</p>
-          </article>
-
-          <article class="project">
-            <div class="project-head">
-              <h4>Realm Wars</h4>
-              <span class="status status--proto">Prototype</span>
-            </div>
-            <p>Stratégie en temps réel dans le navigateur&nbsp;: quatre factions, récolte de ressources, construction et adversaires pilotés par une IA.</p>
-            <p class="stack">JavaScript, HTML5 Canvas</p>
-          </article>
-        </div>
-      </div>
+      <p class="lead">Faits sur mon temps libre.</p>
 
       <div class="group">
         <h3>Applis auto-hébergées</h3>
         <div class="group-list">
-          <article class="project">
-            <div class="project-head">
-              <h4>Mes Quêtes</h4>
-              <span class="status status--live">En service</span>
-            </div>
-            <p>Les tâches de la maison, version jeu&nbsp;: chaque tâche rapporte des points, peut être confiée à quelqu’un, et chaque téléphone reçoit une notification quand une tâche est créée. Hébergée sur mon serveur Debian, avec une appli Android.</p>
-            <p class="stack">Serveur Debian, appli Android</p>
-          </article>
-
-          <article class="project">
-            <div class="project-head">
-              <h4>Foyer</h4>
-              <span class="status status--wip">En cours</span>
-            </div>
-            <p>Mon assistant maison, écrit de zéro plutôt que monté sur Home Assistant. Il sait qui est à la maison en repérant les téléphones sur le Wi-Fi, allume et éteint les prises connectées et lance des automatismes. Interface en verre dépoli, façon iOS.</p>
-            <p class="stack">Serveur Debian, interface web mobile</p>
-          </article>
-
           <article class="project">
             <div class="project-head">
               <h4>Site du Club Escrime Clermont</h4>
@@ -194,11 +126,11 @@
         </div>
         <div class="row">
           <dt>Systèmes</dt>
-          <dd>Debian, Ubuntu Server, Proxmox, Hyper-V, LVM, Samba, hébergement OVH</dd>
+          <dd>Debian, Proxmox, Hyper-V, LVM, Samba, hébergement OVH</dd>
         </div>
         <div class="row">
           <dt>Développement</dt>
-          <dd>JavaScript, HTML5 Canvas, Node.js, Socket.IO, Three.js, Rust, Godot</dd>
+          <dd>JavaScript, Rust</dd>
         </div>
         <div class="row">
           <dt>À la maison</dt>
@@ -209,7 +141,7 @@
 
     <section id="contact" class="section wrap" aria-labelledby="titre-contact">
       <h2 id="titre-contact">Me contacter</h2>
-      <p class="lead">Pour parler intégration, d’un projet ou d’un de mes jeux.</p>
+      <p class="lead">Pour parler intégration ou d’un de mes projets.</p>
       <ul class="contact-list">
         <li><a href="https://github.com/TomJ02">github.com/TomJ02</a></li>
         <!-- Pour ajouter l’e-mail, retirez les marques de commentaire et mettez votre adresse :

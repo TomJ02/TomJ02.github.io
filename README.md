@@ -28,7 +28,7 @@ Chaque `git push` sur `main` met le site à jour.
 Tout le texte est dans `index.html`.
 
 - **Projets** : chaque projet est un bloc `<article class="project">`. Le statut se règle avec la classe :
-  `status--live` (rond plein : en service, jouable), `status--wip` (demi-rond : en cours), `status--proto` (rond vide : prototype).
+  `status--live` (rond plein : en service), `status--wip` (demi-rond : en cours), `status--proto` (rond vide : prototype).
 - **Contact** : l’e-mail et LinkedIn sont déjà prêts en commentaire dans la section `#contact`, il suffit de les décommenter.
 - **Message HL7 du haut de page** : chaque champ cliquable est un `<span class="f">` avec trois attributs :
   `data-ref` (ex. `PID-5`), `data-name` (nom du champ) et `data-note` (l’explication affichée à côté).
